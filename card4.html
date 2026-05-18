@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            font-family: "DM Sans", sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        section{
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+        }
+        
+        .container {            
+           max-width: 1280;
+           padding: 0 20px;
+           margin: 0 auto;
+        }
+
+        .title {
+            font-weight: 700;
+            font-size: 42px;
+            line-height: 52px;
+            letter-spacing: -0.4px;
+            text-align: center;
+            color: #1E0E62;
+            margin-bottom: 20px;
+            margin-top: 100px
+        }
+
+        .para {
+            font-weight: 500;
+            font-size: 18px;
+            line-height: 28px;
+            color: black;
+            opacity: 60%;
+            max-width: 764px;
+            margin: auto;
+            margin-top: 20px;
+            margin-bottom: 52px;
+        }
+
+        .card-parent {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 29px;
+            margin-top: 52px;
+
+
+        }
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            background-color: #F7F7F8;
+            justify-content: center;
+            border-radius: 10px;
+            height: 160px;
+            width: 270px;
+            align-items: center;
+
+        }
+
+        .card2 {
+            display: flex;
+            flex-direction: column;
+            background-color: #F7F7F8;
+            justify-content: center;
+            border-radius: 10px;
+            height: 160px;
+            width: 270px;
+            align-items: center;
+
+        }
+
+        .card-parent2 {
+            display: flex;
+            justify-content: center;
+            gap: 29px;
+            margin-top: 30px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <div class="container">
+            <div>
+                <p class="title">Trusted by over 500 great businesses</p>
+                <p class="para">Startup Framework includes great form options for your startup projects.Each
+                    component is coded for web which makes creating a website quick and easy.</p>
+            </div>
+
+            <div class="card-parent">
+                <div class="card">
+                    <img width="113" height="113px" class="image" src="./assets/images/svg/starbuks.svg" alt="starbuks">
+                </div>
+                <div class="card">
+                    <img width="175px" height="66px" class="image" src="./assets/images/png/Pepsi.png" alt="Pepsi">
+                </div>
+                <div class="card">
+                    <img width="184px" height="44px" class="image" src="./assets/images/svg/walmart.svg" alt="Walmart">
+                </div>
+                <div class="card">
+                    <img width="193px" height="39px" class="image" src="./assets/images/svg/Azendoo.svg" alt="Azendoo">
+                </div>
+            </div>
+            <div class="card-parent2">
+                <div class="card2">
+                    <img width="120px" height="57px" class="image" src="./assets/images/svg/cnn.svg" alt="CNN">
+                </div>
+                <div class="card2">
+                    <img width="162px" height="30px" class="image" src="./assets/images/svg/Philips.svg" alt="Philips">
+                </div>
+                <div class="card2">
+                    <img width="99px" height="101px" class="image" src="./assets/images/svg/Pizza Hut.svg" alt="Pizza">
+                </div>
+                <div class="card2">
+                    <img width="185px" height="57px" class="image" src="./assets/images/svg/Beanstalk.svg" alt="Beanstalk">
+                </div>
+            </div>
+
+        </div>
+    </section>
+</body>
+
+</html>

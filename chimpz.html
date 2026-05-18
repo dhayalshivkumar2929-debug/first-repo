@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chimpz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+
+        }
+
+        .main-parent {
+            background-image: url(./assets/images/png/chimpz-background.png);
+            min-height: 810px;
+            position: relative;
+            overflow: hidden;
+            background-size: 100% 100%;
+
+        }
+
+        .container {
+            max-width: 1140px;
+            padding: 0 20px;
+            margin: 0 auto;
+        }
+
+        .image {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .list-parent {
+            display: flex;
+            align-items: center;
+            padding-top: 38px;
+            justify-content: space-between;
+
+        }
+
+        .social {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+
+
+        .social-media img {
+            width: 20px;
+            height: 20px;
+            gap: 8px;
+
+
+        }
+
+        .monkey {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+
+
+        .list {
+            list-style-type: none;
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            color: #FFFFFF;
+            right: 498px;
+            font-family: "DM Sans", sans-serif;
+            font-weight: 400;
+            font-style: Regular;
+            font-size: 16px;
+            opacity: 70%;
+            line-height: 150%;
+        }
+
+        .list1 {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+
+        }
+
+        .btn {
+            border-radius: 36px;
+            border: none;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 100%;
+            background-color: #FFC20A;
+            width: 144px;
+            height: 51px;
+            color: #FFFFFF;
+            font-family: "Dela Gothic One", sans-serif;
+            top: 25px;
+            right: 150px;
+        }
+
+        @media (max-width:1226px) {
+            .main-parent {
+                flex-direction: column;
+
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main-parent">
+        <div class="container">
+            <div class="list-parent">
+                <img class="image" src="./assets/images/svg/monkey-logo.svg" alt="">
+                <div class="list1">
+                    <ul class="list">
+                        <li>Home</li>
+                        <li>About</li>
+                        <li>How to buy</li>
+                        <li>Tokenomics</li>
+                        <li>Roadmap</li>
+                    </ul>
+                    <div class="social">
+                        <div class="social-media">
+                            <img src="./assets/images/svg/discord.svg" alt="">
+                            <img src="./assets/images/svg/telegram.svg" alt="">
+                            <img src="./assets/images/svg/twitter.svg" alt="">
+                        </div>
+                        <button class="btn">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+</body>
+
+</html>

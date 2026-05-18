@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>table</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+        rel="stylesheet">
+
+</head>
+<style>
+    * {
+        font-family: "DM Sans", sans-serif;
+        margin: 0;
+         box-sizing: border-box;
+        padding: 0;
+
+    }
+
+    .container {
+        max-width: 1210px;
+        margin: 0 auto;
+        padding: 0 20px;
+       
+    }
+
+    table,
+    thead,
+    th,
+    tbody,
+    td {
+        border-collapse: collapse;
+        border: 1px solid #EBEAED;
+    }
+
+    .heading {
+        font-weight: 700;
+        font-size: 42px;
+        color: #1E0E62;
+        line-height: 52px;
+        letter-spacing: -0.4px;
+        text-align: center;
+        
+
+    }
+
+    .table-heading {
+        height: 140px;
+
+    }
+
+
+    .table-head {
+        font-weight: 500;
+        font-size: 18px;
+        color: rgba(30, 14, 98, 1);
+        line-height: 28px;
+        letter-spacing: 0px;
+        text-align: center;
+
+    }
+    
+     th{
+        min-width: 297px;
+     }
+    
+    .pro-pl {
+        font-family: DM Sans;
+        font-weight: 500;
+        font-size: 18px;
+        color: rgba(30, 14, 98, 1);
+        line-height: 28px;
+        letter-spacing: 0px;
+        text-align: center;
+
+    }
+
+    .com-pl {
+        font-weight: 500;
+        font-size: 18px;
+        color: rgba(30, 14, 98, 1);
+        line-height: 28px;
+        letter-spacing: 0px;
+        text-align: center;
+
+    }
+
+    .table-plan {
+        font-weight: 400;
+        font-size: 16px;
+        color: rgba(30, 14, 98, 1);
+        line-height: 26px;
+        max-width: 207px;
+        margin: 0 auto;
+    }
+
+
+
+
+    .prize {
+        font-weight: 700;
+        font-size: 14px;
+        color: rgba(21, 20, 57, 0.4);
+        line-height: 26px;
+        letter-spacing: 2px;
+        text-align: right;
+        text-transform: uppercase;
+        padding-right: 23px;
+
+    }
+
+    .dollor1 {
+        vertical-align: top;
+        font-weight: 400;
+        font-size: 16px;
+        color: rgba(30, 14, 98, 1);
+        line-height: 26px;
+        letter-spacing: 0px;
+        text-align: center;
+        margin-right: 12px;
+
+    }
+
+    .dollor2 {
+        vertical-align: top;
+        font-weight: 400;
+        font-size: 16px;
+        color: rgba(30, 14, 98, 1);
+        line-height: 26px;
+        letter-spacing: 0px;
+        text-align: center;
+        margin-right: 2px;
+    }
+
+    .dollor3 {
+        vertical-align: top;
+        font-weight: 400;
+        font-size: 16px;
+        color: rgba(30, 14, 98, 1);
+        line-height: 26px;
+        letter-spacing: 0px;
+        text-align: center;
+        margin-right: 9px;
+    }
+
+
+    .text-19 {
+        font-weight: 700;
+        font-size: 58px;
+        color: rgba(30, 14, 98, 1);
+        line-height: 70px;
+        letter-spacing: -1px;
+        text-align: center;
+    }
+
+    .text-49 {
+        font-weight: 700;
+        font-size: 58px;
+        color: rgba(30, 14, 98, 1);
+        line-height: 70px;
+        letter-spacing: -1px;
+        text-align: center;
+    }
+
+    .text-99 {
+        font-weight: 700;
+        font-size: 58px;
+        color: rgba(30, 14, 98, 1);
+        line-height: 70px;
+        letter-spacing: -1px;
+        text-align: center;
+    }
+
+    .first-row {
+
+        height: 152px;
+    }
+
+    .second-row {
+        height: 59px;
+    }
+
+    .infinity {
+        font-weight: 400;
+        font-size: 16px;
+        color: rgba(30, 14, 98, 1);
+        line-height: 26px;
+        letter-spacing: 0px;
+        text-align: center;
+
+    }
+
+
+    .box1 {
+        background-color: #EAEAED;
+        border-radius: 6px;
+        width: 20px;
+        height: 20px;
+        margin: 0 auto;
+
+    }
+
+    .box2 {
+        background-color: #25DAC5;
+        border-radius: 6px;
+        width: 20px;
+        height: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto;
+    }
+
+    .btn1 {
+        font-weight: 500;
+        font-size: 18px;
+        background-color: #FFFFFF;
+        color: #1E0E62;
+        line-height: 26px;
+        border: 2px solid #EBEAED;
+        border-radius: 100px;
+        padding: 12px 30px;
+         text-align: center;
+        margin: 0 auto;
+        display: flex;
+
+
+
+    }
+
+    .btn2 {
+        font-weight: 500;
+        font-size: 18px;
+        color: #FFFFFF;
+        line-height: 26px;
+        background-color: #25DAC5;
+        padding: 12px 30px;
+        border-radius: 100px;
+        border: none;
+         text-align: center;
+        margin: 0 auto;
+        display: flex;
+      
+
+    }
+    table{
+        width: 100%;
+    }
+    .overflow-x-auto{
+        overflow-x: auto;
+    }
+    ::-webkit-scrollbar{
+        width: 12px;
+        height: 12px;
+       
+
+        
+    }
+    ::-webkit-scrollbar-track{
+        background-color: red;
+    }
+    
+
+    
+</style>
+
+<body>
+    <div class="container">
+        <h1 class="heading">Do more with Startup Framework</h1>
+        <div class="overflow-x-auto">
+            <table cellpadding="0" cellspacing="0" border="0">
+                <thead class="table-heading">
+                    <th></th>
+                    <th>
+                        <p class="table-head">Basic Plan</p>
+                        <p class="table-plan"> All the basic for starting a new business</p>
+                    </th>
+                    <th>
+                        <p class="pro-pl">Pro Plan </p>
+                        <p class="table-plan">Everithing you need for a growing business</p>
+                    </th>
+                    <th>
+                        <p class="com-pl"> Company Plan </p>
+                        <p class="table-plan"> Perfect for companies, agencies & teams</p>
+                    </th>
+                </thead>
+                <tbody>
+                    <tr class="first-row">
+                        <td class="prize">Price</td>
+                        <td class="text-19"> <span class="dollor1">$</span>19</td>
+                        <td class="text-49"> <span class="dollor2">$</span>49</td>
+                        <td class="text-99"> <span class="dollor3">$</span>99</td>
+                    </tr>
+                    <tr class="second-row">
+                        <td class="prize">Hosted Projects</td>
+                        <td class="infinity">Unlimited</td>
+                        <td class="infinity">Unlimited</td>
+                        <td class="infinity">Unlimited</td>
+                    </tr>
+                    <tr class="second-row">
+                        <td class="prize">UnHosted Projects</td>
+                        <td class="infinity">2</td>
+                        <td class="infinity">10</td>
+                        <td class="infinity">Unlimited</td>
+                    </tr>
+                    <tr class="second-row">
+                        <td class="prize">Billing</td>
+                        <td>
+                            <div class="box1"></div>
+                        </td>
+                        <td>
+                            <p class="box2"><svg width="10" height="7" viewBox="0 0 10 7" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M1 3.5L3.64706 6L9 1" stroke="#1E0E62" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </p>
+                        </td>
+                        <td>
+                            <p class="box2"><svg width="10" height="7" viewBox="0 0 10 7" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M1 3.5L3.64706 6L9 1" stroke="#1E0E62" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </p>
+                        </td>
+                    </tr>
+                    <tr class="second-row">
+                        <td class="prize">Support</td>
+                        <td class="infinity">Forum</td>
+                        <td class="infinity">Chat</td>
+                        <td class="infinity">Phone Call</td>
+                    </tr>
+                    <tr class="second-row">
+                        <td class="prize">Custom Domen</td>
+                        <td>
+                            <p class="box1"></p>
+                        </td>
+                        <td>
+                            <p class="box2"><svg width="10" height="7" viewBox="0 0 10 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1 3.5L3.64706 6L9 1" stroke="#1E0E62" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</p>
+                        </td>
+                        <td>
+                            <p class="box2"><svg width="10" height="7" viewBox="0 0 10 7" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M1 3.5L3.64706 6L9 1" stroke="#1E0E62" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </p>
+                        </td>
+                    </tr>
+                    <tr class="second-row">
+                        <td class="prize">Dashboard</td>
+                        <td>
+                            <p class="box1"></p>
+                        </td>
+                        <td>
+                             <p class="box2"><svg width="10" height="7" viewBox="0 0 10 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1 3.5L3.64706 6L9 1" stroke="#1E0E62" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</p>
+                        </td>
+                        <td>
+                        <p class="box2"><svg width="10" height="7" viewBox="0 0 10 7" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M1 3.5L3.64706 6L9 1" stroke="#1E0E62" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </p>
+                        </td>
+                    </tr>
+                    <tr class="first-row">
+                        <td></td>
+                        <td><button class="btn1">Get Started for Free</button></td>
+                        <td><button class="btn2">Get Started for Free</button></td>
+                        <td><button class="btn1">Get Started for Free</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+
+</html>

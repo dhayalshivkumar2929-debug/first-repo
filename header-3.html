@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>header</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+        rel="stylesheet">
+
+</head>
+<style>
+    * {
+        font-family: "DM Sans", sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    .list-parent {
+        display: flex;
+        justify-content: space-between;
+        padding: 50px 0;
+        flex-direction: row;
+    }
+
+    .list {
+        display: flex;
+        gap: 35px;
+        color: #15143966;
+        align-items: center;
+    }
+
+    .start {
+        font-weight: 700;
+        font-size: 24px;
+        color: #1E0E62;
+        line-height: 100%;
+        letter-spacing: -0.29px;
+        text-align: center;
+
+    }
+    a {
+        text-decoration: none;
+        color: inherit;
+    }
+    .btn {
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 26px;
+        color: white;
+        border-radius: 100px;
+        background-color: #25DAC5;
+        border: none;
+        cursor: pointer;
+        padding: 7px 18px;
+    }
+    label[for="main-box"] {
+        display: none;
+
+    }
+    @media (max-width:425px) {
+        .list{
+         flex-direction: column;
+         justify-content: center;
+         align-items: center;
+         width: 100%;
+         height: 100%;
+         position: fixed;
+         top: 0;
+         right: -100%;
+         transition: all 300ms linear;
+
+        }
+        #main-box:checked~.list {
+            right: 0;
+        }
+        label[for="main-box"]{
+            display: flex;
+            position: relative;
+            z-index: 2;
+        }
+    }
+
+</style>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="list-parent">
+                <div class="start">
+                    <p>Startup 3</p>
+                </div>
+                <input type="checkbox" id="main-box" hidden>
+                <label for="main-box" ><div class="btn">menu</div></label>
+                <div class="list">
+                    <p>API</p>
+                    <p>Help</p>
+                    <p>Login</p>
+                    <button class="btn" ><a href="https://www.radialcode.com/">Sign Up</a></button>
+                </div>
+            </div>
+    </header>
+</body>
+
+</html>

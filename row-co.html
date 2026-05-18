@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            max-width: 1050px;
+            padding: 0 20px;
+            margin: 0 auto;
+        }
+
+        .row {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .col-6 {
+            width: 50%;
+        }
+
+        .left-side-content {
+            background-color: black;
+            height: 300px;
+
+        }
+
+        .right-side-content {
+            background-color: brown;
+            height: 600px;
+            flex-direction: row;
+            display: flex;
+            align-items: center;
+        }
+
+        .two-boxes {
+            background-color: aqua;
+            height: 600px;
+        }
+
+        .single {
+            background-color: antiquewhite;
+            height: 300px;
+        }
+
+      @media (max-width:992px) {
+        .row{
+            flex-direction: column;
+        }
+      }
+    </style>
+</head>
+
+<body>
+    <div class="main-parent">
+        <div class="container">
+            <div class="row">
+                <div class="col-6">
+                    <div class="left-side-content"></div>
+                </div>
+                <div class="col-6">
+                    <div class="right-side-content">
+                        <div class="col-6">
+                            <div class="two-boxes">
+
+                                <div>1</div>
+                                <div>2</div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="single-box">
+                                <div class="single"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

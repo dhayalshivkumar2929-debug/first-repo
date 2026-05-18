@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .parent {
+            position: relative;
+            height: 100vh;
+            background-color: antiquewhite;
+        }
+
+        .absolute-box {
+            width: 100px;
+            height: 100px;
+            background: #000;
+            position: absolute;
+            bottom: 0;
+            right: 0;
+        }
+
+        .card {
+            width: 600px;
+            height: 600px;
+            background-color: red;
+            position: relative;
+        }
+
+        .fixed-box {
+            width: 100px;
+            height: 100px;
+            background-color: blueviolet;
+            position: fixed;
+            bottom: 0;
+            right: 0;
+        }
+
+        .second-parent {
+        
+            background-color: black;
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        .sticky-box {
+            width: 100px;
+            height: 100px;
+            background-color: aquamarine;
+            position: sticky;
+            top: 5px;
+        }
+
+        .right-side {
+            height: 1900px;
+            background-color: red;
+            width: 500px;
+        }
+        .sticky-parent{
+            height: 400vh;
+            background-color: blueviolet;
+        }
+        .box{
+            width: 50px;
+            height: 50px;
+            background-color: brown;
+        }
+        .boxes-parent{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            position: absolute;
+            top: 0;
+            right: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="parent">
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Labore porro necessitatibus totam quaerat eum quam
+            reprehenderit, tempore dolorum libero est, ut voluptates omnis tenetur rerum nihil adipisci. Repudiandae,
+            porro optio!</p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Labore porro necessitatibus totam quaerat eum quam
+            reprehenderit, tempore dolorum libero est, ut voluptates omnis tenetur rerum nihil adipisci. Repudiandae,
+            porro optio!</p>
+        <div class="card">
+            <div class="absolute-box"></div>
+        </div>
+
+        
+        <div class="fixed-box"></div>
+
+
+
+    </div>
+
+
+
+    <div class="sticky-parent">
+        <div class="second-parent">
+            <div class="sticky-box"></div>
+            <div class="right-side"></div>
+        </div>
+    </div>
+
+
+
+    <div class="boxes-parent">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+</body>
+
+</html>
